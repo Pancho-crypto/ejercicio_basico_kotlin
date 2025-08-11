@@ -1,0 +1,24 @@
+fun main() {
+    /*println("Hello, world!!!");
+    var nombre: Int?; // 
+    val impuesto_IVA: Int = 16; //
+    var hora = 16.6;
+    // var hora: Double = 16.6
+    hora = "Las tres en punto";
+    
+    var existe_gato_schrodinger: Boolean?; */
+    
+    val nombre: String = "Petra";
+    
+    var edad: Int? = null;
+    val mayoria_de_edad = 18;
+    
+    println("${edad ?: 0} es el valor actual de edad")
+    
+    if(edad > mayoria_de_edad){
+        println("${nombre} es mayor de edad")
+    }
+    else{
+        println("No es mayor de edad")
+    }
+}
